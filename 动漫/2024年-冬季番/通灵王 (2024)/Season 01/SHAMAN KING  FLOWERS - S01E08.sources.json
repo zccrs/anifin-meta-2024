@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "work_id": "a9de4ef1624b",
+  "title": "通灵王",
+  "year": "2024",
+  "tmdb": "232865",
+  "path": "动漫/2024年-冬季番/通灵王 (2024)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[诸神字幕组][通灵王][SHAMAN KING 2021][08][简繁日语字幕][1080P][HEVC MKV]",
+      "magnet": "magnet:?xt=urn:btih:WE7Y6Z35AVIV6CR5UHOH3D5C7F3KSMWV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 23 May 2021 20:52:39 +0800",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "诸神字幕组"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[诸神字幕组][通灵王][SHAMAN KING 2021][08][简日双语字幕][720P][CHS MP4]",
+      "magnet": "magnet:?xt=urn:btih:Q6MTST3V5422FU765SHNTYNX7BDUKJYI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 23 May 2021 20:52:28 +0800",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "诸神字幕组"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Shaman King: Flowers S01E08 [1080p] [HEVC WEBRip]",
+      "magnet": "magnet:?xt=urn:btih:6eee6703483a111226174e16bbffd9d335128d77&dn=%5BEMBER%5D%20Shaman%20King%3A%20Flowers%20S01E08%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D",
+      "infohash": "6eee6703483a111226174e16bbffd9d335128d77",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 05 Mar 2024 17:39:37 -0000",
+      "page_url": "https://nyaa.si/download/1786051.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Icebox] Shaman King Flowers - 08 (1080p) - English subs",
+      "magnet": "magnet:?xt=urn:btih:c5a03eb68a0fd04ef15e5bad1cfa23fb66345894&dn=%5BIcebox%5D%20Shaman%20King%20Flowers%20-%2008%20%281080p%29%20-%20English%20subs",
+      "infohash": "c5a03eb68a0fd04ef15e5bad1cfa23fb66345894",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 05 Mar 2024 11:55:28 -0000",
+      "page_url": "https://nyaa.si/download/1785984.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Icebox"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

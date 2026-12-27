@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <title>沙漠大冒险</title>
+  <originaltitle>沙漠大冒险</originaltitle>
+  <year>2024</year>
+  <plot>在魔物与人类都苦于缺水的沙漠世界，恶魔王子别西卜与治安官拉奥联手，踏上寻找沙漠某处“幻之泉”的旅程。</plot>
+  <rating>6.8</rating>
+  <uniqueid type="tmdb" default="true">239478</uniqueid>
+  <tmdbid>239478</tmdbid>
+  <uniqueid type="imdb">tt29958256</uniqueid>
+  <imdbid>tt29958256</imdbid>
+  <genre>超自然</genre>
+  <genre>动作</genre>
+  <genre>冒险</genre>
+  <genre>奇幻</genre>
+</tv>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <title>夏目友人帐 柒</title>
+  <originaltitle>夏目友人帐 柒</originaltitle>
+  <season_label>第七季</season_label>
+  <season_number>7</season_number>
+  <series_title>夏目友人帐 柒</series_title>
+  <series_id>tmdb:69500</series_id>
+  <year>2024</year>
+  <plot>与温柔友人们共度的珍贵时光——
+一段美丽而缥缈的人与妖的故事。
+
+从小就能看见妖怪的少年夏目贵志，
+继承了祖母玲子的遗物“友人帐”，
+与自称保镖的猫咪老师一起，
+将名字归还给被束缚其中的妖怪们，度过着每一天。
+
+通过与妖怪以及与之相关之人的接触，
+夏目开始探寻自己应走的路，
+在能够分享心意的友人们的帮助下，
+努力寻找守护珍贵时光的方法。</plot>
+  <rating>7.8</rating>
+  <uniqueid type="tmdb" default="true">69500</uniqueid>
+  <tmdbid>69500</tmdbid>
+  <bangumiid>443676</bangumiid>
+  <uniqueid type="imdb">tt1352421</uniqueid>
+  <imdbid>tt1352421</imdbid>
+  <genre>超自然</genre>
+  <genre>剧情</genre>
+  <genre>奇幻</genre>
+  <genre>日常</genre>
+</tv>

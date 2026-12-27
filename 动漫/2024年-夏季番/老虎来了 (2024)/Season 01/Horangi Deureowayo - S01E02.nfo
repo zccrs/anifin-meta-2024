@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 17:39:10</dateadded>
+  <title>第 2 集</title>
+  <rating>0</rating>
+  <year>2024</year>
+  <tvdbid>10739958</tvdbid>
+  <tmdbid>5523720</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>장미</name>
+    <role>Ranga (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/장/장미/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>이세아</name>
+    <role>Hoya (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+  </actor>
+  <actor>
+    <name>이세레나</name>
+    <role>금란 (voice)</role>
+    <type>Actor</type>
+    <sortorder>2</sortorder>
+  </actor>
+  <actor>
+    <name>南度亨</name>
+    <role>Heochan (voice) / Narrator (voice)</role>
+    <type>Actor</type>
+    <sortorder>3</sortorder>
+    <thumb>/config/metadata/People/南/南度亨/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>이호산</name>
+    <role>아빠 (성우)</role>
+    <type>Actor</type>
+    <sortorder>4</sortorder>
+    <thumb>/config/metadata/People/이/이호산/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>이지현</name>
+    <role>엄마 (성우)</role>
+    <type>Actor</type>
+    <sortorder>5</sortorder>
+    <thumb>/config/metadata/People/이/이지현/folder.jpg</thumb>
+  </actor>
+  <showtitle>老虎来了</showtitle>
+  <episode>2</episode>
+  <season>1</season>
+  <aired>2024-07-25</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+  <plot>森林中的某一天，郎儿在窗边晨光下沉睡。先醒来的爸爸发现了她。那是个连话都说不清楚的、宛如幼兽般的孩子。起初爸爸以为她是妖怪，想把她赶走，结果却反而陪她玩得不亦乐乎。妈妈被吵闹声吵醒后看到郎儿，认定是山神赐予的孩子，欣喜不已。爸爸虽说要再考虑考虑，但看到妻子满心欢喜，终于下定决心把她当作家人……</plot>
+</episodedetails>
