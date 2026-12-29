@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "8f691e03e8cf",
+  "title": "赘婿 第二季",
+  "year": "2024",
+  "tmdb": "139173",
+  "path": "动漫/2024年-夏季番/赘婿 第二季 (2024)",
+  "season": 2,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "赘婿 第二季 第3话 大雨",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2024-08-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep829058",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1344000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 829058,
+        "cid": 500001633459218,
+        "bvid": "BV1WYvKeMENv",
+        "season_id": 47998,
+        "title": "3",
+        "long_title": "大雨",
+        "duration_ms": 1344000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

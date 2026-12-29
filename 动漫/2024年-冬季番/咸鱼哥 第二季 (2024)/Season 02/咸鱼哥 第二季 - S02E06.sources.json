@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "dfe9adf48402",
+  "title": "咸鱼哥 第二季",
+  "year": "2024",
+  "tmdb": "128215",
+  "path": "动漫/2024年-冬季番/咸鱼哥 第二季 (2024)",
+  "season": 2,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "咸鱼哥 第二季 第6话 引蛇出洞",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2024-03-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep811435",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1130000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 811435,
+        "cid": 1469045956,
+        "bvid": "BV1xJ4m1a7QH",
+        "season_id": 43341,
+        "title": "6",
+        "long_title": "引蛇出洞",
+        "duration_ms": 1130000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -42,6 +42,38 @@
         "group": "赘婿 第二季"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "赘婿 第二季 第16话 星火",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2024-11-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep829071",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1741000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 829071,
+        "cid": 26577601094,
+        "bvid": "BV141DPYxEFq",
+        "season_id": 47998,
+        "title": "16",
+        "long_title": "星火",
+        "duration_ms": 1741000
+      }
     }
   ]
 }
