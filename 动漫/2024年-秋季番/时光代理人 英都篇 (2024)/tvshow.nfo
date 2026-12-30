@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <tv>
   <title>时光代理人 英都篇</title>
   <originaltitle>时光代理人 英都篇</originaltitle>
@@ -12,4 +12,9 @@
   <genre>奇幻</genre>
   <genre>2024</genre>
   <genre>2025年1月</genre>
+  <series_title>时光代理人</series_title>
+  <series_id>tmdb:123542</series_id>
+  <season_number>1</season_number>
+  <season_label>英都篇</season_label>
+  <tmdbid>123542</tmdbid>
 </tv>
